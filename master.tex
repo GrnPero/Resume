@@ -118,7 +118,7 @@
     \vspace{5pt}\item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
-    \end{tabular*}\vspace{-5pt}
+    \end{tabular*}\vspace{-2pt}
 }
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
@@ -184,9 +184,9 @@
 %-------------------------
 % Contact header -- the only thing that differs between print and online.
 %
-% Two variants. \resumeHeader takes five fields ending in LinkedIn and GitHub.
+% Two variants. \resumeHeader takes six fields ending in LinkedIn, GitHub and website.
 % \resumeHeaderSimple is for a resume with neither: name, location, phone,
-% email on one line. Reusing the five-field version for those would stamp a
+% email on one line. Reusing the six-field version for those would stamp a
 % GitHub logo beside an email address in the print build, since the icons there
 % are bound to argument position. Both must stay in sync across the two
 % branches below and markdown.tex -- see MAINTAINING.md.
@@ -194,11 +194,11 @@
   % PRINT: icon glyphs. Nothing is clickable on paper, so labels are dropped
   % in favour of logos. The trailing "\ " after each icon is a real space.
   \newcommand{\resumeLink}[2]{#2}
-  \newcommand{\resumeHeader}[5]{
+  \newcommand{\resumeHeader}[6]{
     \begin{center}
       \textbf{\Huge \scshape #1} \\ \vspace{6pt}
       \small \faPhone\ #2 $|$ \faEnvelope\ #3 \\ \vspace{4pt}
-      \small \faLinkedin\ #4 $|$ \faGithub\ #5
+      \small \faLinkedin\ #4 $|$ \faGithub\ #5 $|$ \faGlobe\ #6
     \end{center}
   }
   \newcommand{\resumeHeaderSimple}[4]{
@@ -212,11 +212,11 @@
   % parsers frequently mangle or drop icon-font glyphs along with the
   % contact detail beside them.
   \newcommand{\resumeLink}[2]{\href{#1}{\underline{#2}}}
-  \newcommand{\resumeHeader}[5]{
+  \newcommand{\resumeHeader}[6]{
     \begin{center}
       \textbf{\Huge \scshape #1} \\ \vspace{6pt}
       \small #2 $|$ #3 \\ \vspace{4pt}
-      \small #4 $|$ #5
+      \small #4 $|$ #5 $|$ #6
     \end{center}
   }
   \newcommand{\resumeHeaderSimple}[4]{

@@ -4,6 +4,7 @@
 % looks. To add a tailored variant, copy this file (see MAINTAINING.md).
 
 \input{content/_header.tex}
+\resumeCompact
 
 \section{Summary}
 \resumeSummary{Full-stack developer shipping production software for lending, healthcare, and real estate teams, from Laravel/PostgreSQL to React, who has adopted AI tools like Claude Code into my workflow.}
@@ -12,9 +13,9 @@
 \resumeSkillListStart
   \resumeSkill{Languages}{PHP, SQL, JavaScript, TypeScript, HTML, CSS}
   \resumeSkill{Databases}{MySQL, PostgreSQL, Redis}
-  \resumeSkill{Frameworks}{Laravel, Lumen, Livewire, Filament, React, Tailwind, Alpine.js, PHPUnit}
+  \resumeSkill{Frameworks}{Laravel, Lumen, Livewire, Filament, React, Next.js, Tailwind, Alpine.js, PHPUnit, Vitest}
   \resumeSkill{AI Tools}{Claude Code, GitHub Copilot, OpenAI API}
-  \resumeSkill{Developer Tools}{Docker, Postman, Vite, Vercel, Storybook, Figma, Android Studio, Xcode}
+  \resumeSkill{Developer Tools}{Docker, GitHub Actions, Postman, Vite, Vercel, ESLint, Prettier, Storybook, Figma}
 \resumeSkillListEnd
 
 \section{Experience}
@@ -48,6 +49,17 @@
       \resumeItemLead{Query Optimization}{Optimized queries powering an internal feature for the Principal Software Engineer}
     \resumeItemListEnd
 
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Portfolio Site} $|$ \href{https://rodrigoalvarezcobarruvias.com}{https://rodrigoalvarezcobarruvias.com}}{Dec. 2026 -- Present}
+    \resumeItemListStart
+      \resumeItemLead{Agentic Development}{Took the site from design doc to production, directing Claude Code story by story}
+      \resumeItemLead{Accessible UI}{Tested 4.5:1 text contrast across all 11 themes and turned off animation for reduced motion}
+      \resumeItemLead{Quality Gates}{Gated every PR on unit tests, lint, typecheck, and a static build, plus automated AI review}
+    \resumeItemListEnd
 \resumeSubHeadingListEnd
 
 \input{content/_education.tex}

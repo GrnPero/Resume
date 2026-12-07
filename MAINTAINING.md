@@ -185,7 +185,7 @@ conditional in `master.tex` — icons are presentation, so they never appear in
 
 ```latex
 \faPhone\ #2 $|$ \faEnvelope\ #3 \\
-\faLinkedin\ #4 $|$ \faGithub\ #5
+\faLinkedin\ #4 $|$ \faGithub\ #5 $|$ \faGlobe\ #6
 ```
 
 The trailing `\ ` after each icon is a real space; without it the glyph collides
@@ -204,7 +204,7 @@ and render it in **both** header definitions in `master.tex` **and** in
 
 `\resumeHeaderSimple` takes name, location, phone, email and renders them on one
 line. It exists because `\resumeHeader` binds its icons to argument position —
-field 4 always gets `\faLinkedin`, field 5 always `\faGithub` — so a resume for
+field 4 always gets `\faLinkedin`, field 5 `\faGithub`, field 6 `\faGlobe` — so a resume for
 someone without those accounts cannot reuse it without printing a GitHub logo
 beside an email address.
 

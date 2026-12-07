@@ -11,7 +11,7 @@
 
 909-643-4041 \| <r.alvarezcobarruvias@gmail.com>
 
-[linkedin.com/in/rodrigo-alvarez-722220123/](https://www.linkedin.com/in/rodrigo-alvarez-722220123/) \| [github.com/grnpero](https://github.com/GrnPero)
+[linkedin.com/in/rodrigo-alvarez-722220123/](https://www.linkedin.com/in/rodrigo-alvarez-722220123/) \| [github.com/grnpero](https://github.com/GrnPero) \| [rodrigoalvarezcobarruvias.com](https://rodrigoalvarezcobarruvias.com)
 
 ## Summary
 
@@ -23,11 +23,11 @@ Full-stack developer shipping production software for lending, healthcare, and r
 
 - **Databases**: MySQL, PostgreSQL, Redis
 
-- **Frameworks**: Laravel, Lumen, Livewire, Filament, React, Tailwind, Alpine.js, PHPUnit
+- **Frameworks**: Laravel, Lumen, Livewire, Filament, React, Next.js, Tailwind, Alpine.js, PHPUnit, Vitest
 
 - **AI Tools**: Claude Code, GitHub Copilot, OpenAI API
 
-- **Developer Tools**: Docker, Postman, Vite, Vercel, Storybook, Figma, Android Studio, Xcode
+- **Developer Tools**: Docker, GitHub Actions, Postman, Vite, Vercel, ESLint, Prettier, Storybook, Figma
 
 ## Experience
 
@@ -62,6 +62,18 @@ Full-stack developer shipping production software for lending, healthcare, and r
 - **Refactored Endpoints** — Reworked coworkers’ endpoints to REST conventions, improving codebase consistency
 
 - **Query Optimization** — Optimized queries powering an internal feature for the Principal Software Engineer
+
+## Projects
+
+### **Portfolio Site** $`|`$ <https://rodrigoalvarezcobarruvias.com>
+
+*Dec. 2026 – Present*
+
+- **Agentic Development** — Took the site from design doc to production, directing Claude Code story by story
+
+- **Accessible UI** — Tested 4.5:1 text contrast across all 11 themes and turned off animation for reduced motion
+
+- **Quality Gates** — Gated every PR on unit tests, lint, typecheck, and a static build, plus automated AI review
 
 ## Education
 
