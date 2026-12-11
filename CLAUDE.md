@@ -42,6 +42,13 @@ Rules for the commit command:
 - Describe the change only. Leave out tool attribution such as
   `Co-Authored-By` trailers or "Generated with" footers.
 
+## Job postings
+
+**Save every pasted job posting before tailoring.** When I paste a job posting,
+first save it word for word to `jds/<company>-<role>.md` (lowercase,
+hyphenated; add `-2`, `-3` if the name is taken). Do not reformat or trim it.
+`jds/` is gitignored so postings stay private.
+
 ## Cover letters
 
 **Every tailored resume gets a cover letter.** Whenever a variant is created or

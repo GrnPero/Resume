@@ -24,6 +24,11 @@ All header fields are optional. If one is missing, work it out yourself:
 
 ## Steps
 
+0. **Save the posting.** Before anything else, save the posting word for word
+   to `jds/<company>-<role>.md` (lowercase, hyphenated; add `-2`, `-3` if the
+   name is taken). Leave out the `[Company: ... | Role: ...]` header line and
+   any application questions; do not reformat or trim the posting itself.
+   `jds/` is gitignored.
 1. **Gap check first.** List the posting's must-haves and nice-to-haves, and mark
    each one as:
    - (a) already on the resume

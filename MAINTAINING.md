@@ -100,6 +100,9 @@ builds and the PDF is yours to send, but neither ever enters git — not in a
 commit, not in history, not visible on GitHub. The pre-commit hook's
 `git add pdf/` skips ignored files, so one cannot slip in by accident.
 
+The job posting behind each variant is saved word for word to
+`jds/<company>-<role>.md`, which is gitignored for the same reason.
+
 This matters beyond tidiness: a resume tailored to one employer is usually not
 something you want other employers reading in a public repo.
 

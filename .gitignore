@@ -5,6 +5,9 @@
 content/local-*.tex
 pdf/local-*.pdf
 
+# Saved job postings, one per application -- kept private like local variants
+jds/
+
 # Stray LaTeX artifacts, in case anything is ever built outside .build/
 *.aux
 *.log
