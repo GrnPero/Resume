@@ -23,9 +23,9 @@ Full-stack developer shipping production software for lending, healthcare, and r
 
 - **Databases**: MySQL, PostgreSQL, Redis
 
-- **Frameworks**: Laravel, Lumen, Livewire, Filament, React, Next.js, Tailwind, Alpine.js, PHPUnit, Vitest
+- **Frameworks**: Laravel, Lumen, Livewire, Filament, React, Next.js, Tailwind, Alpine.js, PHPUnit, Pest, Vitest
 
-- **AI Tools**: Claude Code, GitHub Copilot, OpenAI API
+- **AI Tools**: Claude API, Claude Code, GitHub Copilot, OpenAI API
 
 - **Developer Tools**: Docker, GitHub Actions, Postman, Vite, Vercel, ESLint, Prettier, Storybook, Figma
 
@@ -65,15 +65,17 @@ Full-stack developer shipping production software for lending, healthcare, and r
 
 ## Projects
 
-### **Portfolio Site** $`|`$ <https://rodrigoalvarezcobarruvias.com>
+### **Intake Desk**
 
 *Dec. 2026 – Present*
 
-- **Agentic Development** — Took the site from design doc to production, directing Claude Code story by story
+- **AI Automation** — Automated patient intake with Claude, routing uncertain cases to a human review queue
 
-- **Accessible UI** — Tested 4.5:1 text contrast across all 11 themes and turned off animation for reduced motion
+- **Model Evaluation** — Scored extraction accuracy per field on 50 synthetic cases, logging each call’s cost and latency
 
-- **Quality Gates** — Gated every PR on unit tests, lint, typecheck, and a static build, plus automated AI review
+- **Eval Gate** — Blocked PRs in CI when a prompt or model change lowered extraction accuracy
+
+- **Data Privacy** — Stripped identifiers and redacted PII before every model call, encrypting health data at rest
 
 ## Education
 
