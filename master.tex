@@ -188,8 +188,9 @@
 % \resumeHeaderSimple is for a resume with neither: name, location, phone,
 % email on one line. Reusing the six-field version for those would stamp a
 % GitHub logo beside an email address in the print build, since the icons there
-% are bound to argument position. Both must stay in sync across the two
-% branches below and markdown.tex -- see MAINTAINING.md.
+% are bound to argument position. \resumeHeaderNoPhone is \resumeHeader minus
+% the phone: name, email, LinkedIn, GitHub, website. All three must stay in
+% sync across the two branches below and markdown.tex -- see MAINTAINING.md.
 \ifx\format\resumeformatprint
   % PRINT: icon glyphs. Nothing is clickable on paper, so labels are dropped
   % in favour of logos. The trailing "\ " after each icon is a real space.
@@ -199,6 +200,13 @@
       \textbf{\Huge \scshape #1} \\ \vspace{6pt}
       \small \faPhone\ #2 $|$ \faEnvelope\ #3 \\ \vspace{4pt}
       \small \faLinkedin\ #4 $|$ \faGithub\ #5 $|$ \faGlobe\ #6
+    \end{center}
+  }
+  \newcommand{\resumeHeaderNoPhone}[5]{
+    \begin{center}
+      \textbf{\Huge \scshape #1} \\ \vspace{6pt}
+      \small \faEnvelope\ #2 $|$ \faGlobe\ #5 \\ \vspace{4pt}
+      \small \faLinkedin\ #3 $|$ \faGithub\ #4
     \end{center}
   }
   \newcommand{\resumeHeaderSimple}[4]{
@@ -217,6 +225,13 @@
       \textbf{\Huge \scshape #1} \\ \vspace{6pt}
       \small #2 $|$ #3 \\ \vspace{4pt}
       \small #4 $|$ #5 $|$ #6
+    \end{center}
+  }
+  \newcommand{\resumeHeaderNoPhone}[5]{
+    \begin{center}
+      \textbf{\Huge \scshape #1} \\ \vspace{6pt}
+      \small #2 $|$ #5 \\ \vspace{4pt}
+      \small #3 $|$ #4
     \end{center}
   }
   \newcommand{\resumeHeaderSimple}[4]{

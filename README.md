@@ -65,7 +65,7 @@ Full-stack developer shipping production software for lending, healthcare, and r
 
 ## Projects
 
-### **Intake Desk**
+### **Intake Desk** $`|`$ <https://youtu.be/6D6JhiYlROc>
 
 *Dec. 2026 – Present*
 
