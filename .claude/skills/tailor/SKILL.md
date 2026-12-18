@@ -45,7 +45,7 @@ All header fields are optional. If one is missing, work it out yourself:
    for ATS.
 3. **Verify.** Run `./build.sh`, then confirm that every bullet renders on a
    single line in `pdf/local-<company>.pdf`. Fix any that wrap and rebuild.
-4. **Cover letter.** Write it per CLAUDE.md and paste it in chat.
+4. **Cover letter.** Write it per AGENTS.md and paste it in chat.
 5. **Application questions.** If there are any, answer them in my plain
    first-person tone.
 6. **Wrap up** with:

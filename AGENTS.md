@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 LaTeX resume that builds to PDF and Markdown from a shared source.
 See [MAINTAINING.md](MAINTAINING.md) for the architecture, which files to edit,
